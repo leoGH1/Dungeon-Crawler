@@ -1,5 +1,5 @@
 #pragma once
-#include "pch.h"
+#include "pch.hpp"
 
 typedef struct s_stats
 {
@@ -7,10 +7,10 @@ typedef struct s_stats
 	int32_t		max_health;
 	float		regeneration;
 	float		speed;
-	float		crit_damage;
-	float		crit_chance;
+	float		crit_damage; // A ENLEVER
+	float		crit_chance; //a enlever
 	int16_t		armor;
-	int16_t		armor_pen;
+	int16_t		armor_pen; // a enlever
 	int16_t		power;
 	int8_t		luck;
 	uint8_t		level;
